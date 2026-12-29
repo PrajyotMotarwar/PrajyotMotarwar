@@ -109,7 +109,4 @@
   <img alt="GitHub Activity" src="https://www.gitskins.com/api/section/heatmap?username=prajyotmotarwar&theme=github-dark&mode=dark" />
 </picture>
 
-<p align="center">
-  <sub>Prajyot Motarwar · <a href="https://www.gitskins.com/readme-generator?template=community-creative-dev-rt3x">Creative Dev</a> template by <a href="https://www.gitskins.com/creators/himanshu201031">@himanshu201031</a> · Generated with <a href="https://www.gitskins.com/github-profile-readme-generator">GitSkins</a></sub>
-</p>
 
